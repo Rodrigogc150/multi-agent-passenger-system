@@ -1,5 +1,7 @@
 # Multi-Agent Passenger Management System for Urban Mobility Simulation
 
+![Multi-agent passenger system](assets/cover.png)
+
 **SMA.GP:** a multi-agent system in which autonomous **passenger agents** decide how to travel across a simulated smart city, either walking or requesting an autonomous vehicle. They negotiate rides with the vehicle fleet and report how satisfied they were with each trip.
 
 The system is one part of a **distributed society of simulation systems** built by several teams: maps, autonomous vehicles, UI and passengers. All of them communicate through **JSON messages over XMPP**.
